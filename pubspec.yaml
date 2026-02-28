@@ -1,9 +1,9 @@
 name: speech_edge
 description: "Low latency cross-platform audio capture and PCM/WebSocket streaming SDK for Flutter."
-version: 0.1.0
-homepage: https://github.com/iks/speech_edge
-repository: https://github.com/iks/speech_edge
-issue_tracker: https://github.com/iks/speech_edge/issues
+version: 0.1.1
+homepage: https://github.com/SanketKudale/SpeechEdge
+repository: https://github.com/SanketKudale/SpeechEdge
+issue_tracker: https://github.com/SanketKudale/SpeechEdge/issues
 
 environment:
   sdk: ^3.11.0

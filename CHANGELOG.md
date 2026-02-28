@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Updated package metadata links to the public GitHub repository.
+
 ## 0.1.0
 
 - Initial public release of `SpeechEdge`.
