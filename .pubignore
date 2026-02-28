@@ -1,0 +1,14 @@
+# Build/cache/IDE
+.dart_tool/
+.fvm/
+.idea/
+build/
+*.iml
+
+# Flutter project artifacts not needed for package consumers
+android/
+ios/
+linux/
+macos/
+web/
+windows/
